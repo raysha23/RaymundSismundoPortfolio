@@ -22,7 +22,8 @@ export interface Project {
   contributions?: string[]
   planned?: string[]
   technologies: string[]
-  screenshot?: string
+  screenshots?: string[]
+  liveUrl?: string
   note?: string
 }
 

@@ -11,10 +11,10 @@ export const portfolio: PortfolioData = {
     'I build modern websites and custom software solutions that help businesses simplify their operations, improve workflows, and manage their daily activities more efficiently.',
   location: 'Based in Cebu, Philippines',
   availability: 'Open to Freelance Projects',
-  email: 'raymund@example.com', // placeholder — replace with your email
+  email: 'css.raymund@gmail.com', // placeholder — replace with your email
   facebook: 'https://www.facebook.com/raysha23', // placeholder — replace with your profile
   github: 'https://github.com/raysha23',
-  portrait: undefined, // add a path like '/images/raymund.jpg' when ready
+  portrait: '/images/profile/profile.jpg',
   resumeFile: '/resume/Raymund-Sismundo-Resume.pdf',
 
   about: [
@@ -68,15 +68,17 @@ export const portfolio: PortfolioData = {
     {
       id: 'jojos-lechon',
       title: "Jojo's Lechon Booking and Management System",
-      category: 'Real Business Deployment',
+      category: 'Professional / Real-world',
       summary:
-        "Developed and deployed a booking and management system for Jojo's Lechon, helping the business manage customer bookings, orders, payments, inventory, and daily operations.",
+        "Developed and deployed a booking and management system for Jojo's Lechon, helping the business manage customer bookings, orders, payments, inventory, and daily operations. It includes a daily settlement module for sales, collections, expenses, and financial summaries.",
       functionalities: [
         'Booking and order management',
         'Customer and payment management',
         'Inventory management for lechon and belly products',
-        'Daily settlement and financial monitoring',
         'Order tracking and management workflows',
+        'Daily sales monitoring and settlement summaries',
+        'Expense recording and categorization',
+        'Collection and previous payment tracking',
         'Administrative and encoder functionalities',
       ],
       responsibilities: [
@@ -84,6 +86,7 @@ export const portfolio: PortfolioData = {
         'Frontend development using React',
         'Backend API development using ASP.NET Core Web API',
         'Database design and management using SQL Server',
+        'Daily settlement module development',
         'Production deployment and system maintenance',
       ],
       technologies: [
@@ -95,30 +98,49 @@ export const portfolio: PortfolioData = {
         'Entity Framework Core',
         'SQL Server',
       ],
-      note: 'Screenshot placeholder — replace with a real capture of the system.',
-    },
-    {
-      id: 'daily-settlement',
-      title: 'Daily Settlement Management Module',
-      category: 'Business Management System Feature',
-      summary:
-        'Developed a daily settlement module to help organize business sales, previous payments, actual collections, expenses, and daily financial summaries.',
-      functionalities: [
-        'Daily sales monitoring',
-        'Expense recording and categorization',
-        'Collection tracking',
-        'Previous payment monitoring',
-        'Settlement summaries and history',
+      screenshots: [
+        "/images/Jojo%27s%20Lechon/1.png",
+        "/images/Jojo%27s%20Lechon/2.png",
+        "/images/Jojo%27s%20Lechon/3.png",
       ],
-      note: "A major module of the Jojo's Lechon system, not an unrelated client project.",
-      technologies: ['React', 'ASP.NET Core Web API', 'C#', 'SQL Server'],
+      // Paste the deployed URL here to activate the "View Live" button.
+      liveUrl: '',
+      note: "The daily settlement module is part of this single production system, not a separate client project.",
     },
+    // {
+    //   id: 'barcode-attendance',
+    //   title: 'Student Barcode Monitoring System',
+    //   category: 'Professional / Real-world',
+    //   summary:
+    //     'A paid client project that automates school attendance and record management using barcode IDs and a barcode scanner. It handles in/out logging for students and employees and replaces manual attendance recording.',
+    //   functionalities: [
+    //     'Barcode-based check-in and check-out for students and employees',
+    //     'Automated attendance logging with timestamps',
+    //     'Student and employee record management',
+    //     'In/out monitoring and attendance history',
+    //     'Attendance record lookup and filtering',
+    //   ],
+    //   contributions: [
+    //     'Developed the frontend using React, TypeScript, and Tailwind CSS',
+    //     'Built backend APIs with the Laravel framework',
+    //     'Designed and integrated PostgreSQL database tables for attendance records',
+    //     'Implemented the barcode scanning flow for in/out logging',
+    //     'Participated in system testing and feature improvements',
+    //   ],
+    //   technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Laravel', 'PostgreSQL'],
+    //   screenshots: [
+    //     '/images/StudentBarcode/1.png',
+    //     '/images/StudentBarcode/2.png',
+    //     '/images/StudentBarcode/3.png',
+    //   ],
+    //   note: 'Paid client project for a school. Teachers gave positive feedback after it was used.',
+    // },
     {
       id: 'server-monitoring',
       title: 'Server Monitoring System',
-      category: 'Internship / OJT Project — CoreDev Solutions Inc.',
+      category: 'Internship',
       summary:
-        'Participated in the development of a server monitoring system during my internship at CoreDev Solutions Inc., working with frontend and backend technologies to build system functionalities and manage server-related information.',
+        'Developed a server monitoring system during my internship at CoreDev Solutions Inc., working across frontend and backend features to manage and display server-related information.',
       contributions: [
         'Developed frontend interfaces using React',
         'Worked on backend functionalities using Laravel',
@@ -127,22 +149,126 @@ export const portfolio: PortfolioData = {
       ],
       technologies: ['Laravel', 'React', 'PostgreSQL'],
     },
+
+    // Draft academic entries — review details and add your actual tech stack.
     {
-      id: 'truck-sales',
-      title: 'Truck Sales Management System',
-      category: 'Academic / Thesis Project — In Development',
+      id: 'student-information-system',
+      title: 'Student Information System',
+      category: 'Academic',
       summary:
-        'A thesis project focused on developing a truck sales management system with Linear Regression forecasting for JP Razzaq International Corporation.',
-      planned: [
-        'Truck inventory management',
-        'Vehicle sales monitoring',
-        'Customer information management',
-        'Registration and payment monitoring',
-        'Accessories inventory monitoring',
-        'Sales forecasting using Linear Regression',
+        'Academic project for organizing student records and school-related information through a structured system interface.',
+      functionalities: [
+        'Student record management',
+        'Enrollment and profile information',
+        'Search and filtering of student data',
       ],
-      note: 'Academic project currently in development. Not a completed commercial deployment.',
-      technologies: ['Linear Regression', 'Full-Stack Development', 'Database Design'],
+      technologies: [],
+    },
+    {
+      id: 'mini-lonely-survivor',
+      title: 'MiniLonelySurvivor',
+      category: 'Academic',
+      summary:
+        'Academic game project inspired by the mobile survival genre, focused on gameplay mechanics and interactive controls.',
+      functionalities: [
+        'Player movement and controls',
+        'Survival gameplay loop',
+        'Score and progress tracking',
+      ],
+      technologies: [],
+    },
+    {
+      id: 'ecommerce',
+      title: 'Ecommerce',
+      category: 'Academic',
+      summary:
+        'Academic e-commerce website covering product browsing, cart handling, and the order flow.',
+      functionalities: [
+        'Product listing and browsing',
+        'Shopping cart',
+        'Checkout and order flow',
+      ],
+      technologies: [],
+    },
+    {
+      id: 'bookify',
+      title: 'Bookify — Booking Management System',
+      category: 'Academic',
+      summary:
+        'Academic booking management system for handling reservations and booking records in one place.',
+      functionalities: [
+        'Booking creation and management',
+        'Reservation records',
+        'Schedule or availability viewing',
+      ],
+      technologies: [],
+    },
+    {
+      id: 'ragnarok-online-clone',
+      title: 'Ragnarok Online Clone',
+      category: 'Academic',
+      summary:
+        'Academic project recreating core mechanics of Ragnarok Online as a learning exercise in game development.',
+      functionalities: [
+        'Character movement and controls',
+        'Game interface',
+        'Basic combat or interaction systems',
+      ],
+      technologies: [],
+    },
+    {
+      id: 'clinic-chatbot',
+      title: 'Clinic Chatbot',
+      category: 'Academic',
+      summary:
+        'Academic chatbot project for answering clinic-related questions and guiding users through basic inquiries.',
+      functionalities: [
+        'Conversational chat interface',
+        'Frequently asked question responses',
+        'Clinic information guidance',
+      ],
+      technologies: [],
+    },
+    {
+      id: 'flood-controller',
+      title: 'Flood Controller',
+      category: 'Academic',
+      summary:
+        'Academic project focused on monitoring flood-related data and handling alert or control responses through a system interface.',
+      functionalities: [
+        'Flood level monitoring',
+        'Alert or threshold handling',
+        'Control actions dashboard',
+      ],
+      technologies: [],
+    },
+
+    // Draft personal entries — review details and add your actual tech stack.
+    {
+      id: 'basketball-scoreboard',
+      title: 'Basketball Scoreboard',
+      category: 'Personal Project',
+      summary:
+        'Personal project for tracking basketball scores and displaying game information digitally.',
+      functionalities: [
+        'Score tracking',
+        'Game clock',
+        'Team and player display',
+      ],
+      technologies: [],
+    },
+    {
+      id: 'pycc-website',
+      title: 'Parish Youth Coordination Council (PYCC) Website',
+      category: 'Personal Project',
+      summary:
+        'Personal website project for the Parish Youth Coordination Council, built to share organization information and updates.',
+      functionalities: [
+        'Organization profile pages',
+        'Activity and event updates',
+        'Contact information',
+      ],
+      technologies: [],
     },
   ],
 
@@ -173,7 +299,7 @@ export const portfolio: PortfolioData = {
     {
       role: 'Software Developer',
       organization: "Jojo's Lechon",
-      period: '20XX – Present', // placeholder dates
+      period: '2026 Apr – Present', // placeholder dates
       context: 'Real Business System Development',
       points: [
         'Developed and deployed a booking and management system.',
@@ -186,7 +312,7 @@ export const portfolio: PortfolioData = {
     {
       role: 'Intern Developer',
       organization: 'CoreDev Solutions Inc.',
-      period: '20XX – 20XX', // placeholder dates
+      period: '2026 Jun – 2026 Sept', // placeholder dates
       context: '250 Hours of Internship',
       points: [
         'Developed a server monitoring system using Laravel, React, and PostgreSQL.',

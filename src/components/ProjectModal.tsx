@@ -1,6 +1,8 @@
 import { useEffect } from 'react'
 import type { Project } from '../types'
 import Icon from './Icon'
+import ImageCarousel from './ImageCarousel'
+import LiveDemoButton from './LiveDemoButton'
 
 interface ProjectModalProps {
   project: Project
@@ -80,7 +82,16 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
         </div>
 
         <div className="space-y-8 px-6 py-7 sm:px-8">
-          <p className="text-[15px] leading-relaxed text-white/85">{project.summary}</p>
+          {project.screenshots?.length ? (
+            <div className="aspect-[16/9] overflow-hidden rounded-xl border border-line">
+              <ImageCarousel images={project.screenshots} title={project.title} />
+            </div>
+          ) : null}
+
+          <div className="space-y-4">
+            <p className="text-[15px] leading-relaxed text-white/85">{project.summary}</p>
+            {project.liveUrl !== undefined && <LiveDemoButton url={project.liveUrl} />}
+          </div>
 
           <div className="grid gap-8 sm:grid-cols-2">
             <DetailList title="Key functionalities" items={project.functionalities ?? []} />
@@ -89,21 +100,23 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
             <DetailList title="Planned functionalities" items={project.planned ?? []} />
           </div>
 
-          <div>
-            <h3 className="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-accent">
-              Technologies
-            </h3>
-            <ul className="flex flex-wrap gap-2">
-              {project.technologies.map((technology) => (
-                <li
-                  key={technology}
-                  className="rounded-lg border border-line bg-surface px-3 py-1.5 text-xs text-white/85"
-                >
-                  {technology}
-                </li>
-              ))}
-            </ul>
-          </div>
+          {project.technologies.length > 0 && (
+            <div>
+              <h3 className="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-accent">
+                Technologies
+              </h3>
+              <ul className="flex flex-wrap gap-2">
+                {project.technologies.map((technology) => (
+                  <li
+                    key={technology}
+                    className="rounded-lg border border-line bg-surface px-3 py-1.5 text-xs text-white/85"
+                  >
+                    {technology}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           {project.note && (
             <p className="rounded-xl border border-accent/20 bg-accent/5 px-4 py-3 text-sm text-muted">

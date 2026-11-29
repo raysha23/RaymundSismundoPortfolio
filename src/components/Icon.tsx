@@ -111,6 +111,12 @@ const icons = {
       <path d="m14 6 6 6-6 6" />
     </>
   ),
+  arrowLeft: (
+    <>
+      <path d="M20 12H4" />
+      <path d="m10 6-6 6 6 6" />
+    </>
+  ),
   mapPin: (
     <>
       <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" />
