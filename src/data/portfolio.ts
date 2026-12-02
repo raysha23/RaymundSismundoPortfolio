@@ -1,21 +1,21 @@
-import type { PortfolioData } from '../types'
+import type { PortfolioData } from "../types";
 
 // Everything visible on the site is edited here.
 // Items marked "placeholder" should be replaced with your own information or files.
 export const portfolio: PortfolioData = {
-  name: 'Raymund Sismundo',
-  initials: 'RS',
-  role: 'Full-Stack Developer | Freelance Software Developer',
-  tagline: 'Building practical digital solutions through technology.',
+  name: "Raymund Sismundo",
+  initials: "RS",
+  role: "Full-Stack Developer | Freelance Software Developer",
+  tagline: "Building practical digital solutions through technology.",
   intro:
-    'I build modern websites and custom software solutions that help businesses simplify their operations, improve workflows, and manage their daily activities more efficiently.',
-  location: 'Based in Cebu, Philippines',
-  availability: 'Open to Freelance Projects',
-  email: 'css.raymund@gmail.com', // placeholder — replace with your email
-  facebook: 'https://www.facebook.com/raysha23', // placeholder — replace with your profile
-  github: 'https://github.com/raysha23',
-  portrait: '/images/profile/profile.jpg',
-  resumeFile: '/resume/Raymund-Sismundo-Resume.pdf',
+    "I build modern websites and custom software solutions that help businesses simplify their operations, improve workflows, and manage their daily activities more efficiently.",
+  location: "Based in Cebu, Philippines",
+  availability: "Open to Freelance Projects",
+  email: "css.raymund@gmail.com", // placeholder — replace with your email
+  facebook: "https://www.facebook.com/raysha23", // placeholder — replace with your profile
+  github: "https://github.com/raysha23",
+  portrait: "/images/profile/profile.jpg",
+  resumeFile: "/resume/Raymund-Sismundo-Resume.pdf",
 
   about: [
     `Hi! I'm Raymund, a Full-Stack Developer based in Cebu, Philippines.`,
@@ -24,79 +24,79 @@ export const portfolio: PortfolioData = {
     `I am continuously improving my technical skills, exploring new technologies, and looking for opportunities to collaborate with businesses and fellow developers.`,
   ],
   characteristics: [
-    'Full-Stack Development',
-    'Problem Solving',
-    'Database Design',
-    'Business Process Automation',
-    'System Deployment and Maintenance',
+    "Full-Stack Development",
+    "Problem Solving",
+    "Database Design",
+    "Business Process Automation",
+    "System Deployment and Maintenance",
   ],
 
   socials: [
-    { label: 'GitHub', url: 'https://github.com/raysha23', icon: 'github' },
-    { label: 'Facebook', url: 'https://www.facebook.com/', icon: 'facebook' },
-    { label: 'Email', url: 'mailto:raymund@example.com', icon: 'mail' },
+    { label: "GitHub", url: "https://github.com/raysha23", icon: "github" },
+    { label: "Facebook", url: "https://www.facebook.com/", icon: "facebook" },
+    { label: "Email", url: "mailto:raymund@example.com", icon: "mail" },
   ],
 
   services: [
     {
-      title: 'Website Development',
+      title: "Website Development",
       description:
-        'Develop responsive and modern websites for businesses, organizations, and individuals.',
-      icon: 'globe',
+        "Develop responsive and modern websites for businesses, organizations, and individuals.",
+      icon: "globe",
     },
     {
-      title: 'Custom Business Systems',
+      title: "Custom Business Systems",
       description:
-        'Build customized systems for booking, inventory, sales, financial monitoring, and business management.',
-      icon: 'layers',
+        "Build customized systems for booking, inventory, sales, financial monitoring, and business management.",
+      icon: "layers",
     },
     {
-      title: 'Database Development',
+      title: "Database Development",
       description:
-        'Design, structure, and integrate databases for reliable and organized business applications.',
-      icon: 'database',
+        "Design, structure, and integrate databases for reliable and organized business applications.",
+      icon: "database",
     },
     {
-      title: 'System Maintenance and Improvement',
+      title: "System Maintenance and Improvement",
       description:
-        'Provide technical support, bug fixing, feature improvements, and ongoing system maintenance.',
-      icon: 'tools',
+        "Provide technical support, bug fixing, feature improvements, and ongoing system maintenance.",
+      icon: "tools",
     },
   ],
 
   projects: [
     {
-      id: 'jojos-lechon',
+      id: "jojos-lechon",
       title: "Jojo's Lechon Booking and Management System",
-      category: 'Professional / Real-world',
+      category: "Professional / Real-world",
       summary:
         "Developed and deployed a booking and management system for Jojo's Lechon, helping the business manage customer bookings, orders, payments, inventory, and daily operations. It includes a daily settlement module for sales, collections, expenses, and financial summaries.",
       functionalities: [
-        'Booking and order management',
-        'Customer and payment management',
-        'Inventory management for lechon and belly products',
-        'Order tracking and management workflows',
-        'Daily sales monitoring and settlement summaries',
-        'Expense recording and categorization',
-        'Collection and previous payment tracking',
-        'Administrative and encoder functionalities',
+        "Booking and order management",
+        "Customer and payment management",
+        "Inventory management for lechon and belly products",
+        "Order tracking and management workflows",
+        "Daily sales monitoring and settlement summaries",
+        "Expense recording and categorization",
+        "Collection and previous payment tracking",
+        "Administrative and encoder functionalities",
       ],
       responsibilities: [
-        'Full-stack development',
-        'Frontend development using React',
-        'Backend API development using ASP.NET Core Web API',
-        'Database design and management using SQL Server',
-        'Daily settlement module development',
-        'Production deployment and system maintenance',
+        "Full-stack development",
+        "Frontend development using React",
+        "Backend API development using ASP.NET Core Web API",
+        "Database design and management using SQL Server",
+        "Daily settlement module development",
+        "Production deployment and system maintenance",
       ],
       technologies: [
-        'React',
-        'JavaScript',
-        'Tailwind CSS',
-        'C#',
-        'ASP.NET Core Web API',
-        'Entity Framework Core',
-        'SQL Server',
+        "React",
+        "JavaScript",
+        "Tailwind CSS",
+        "C#",
+        "ASP.NET Core Web API",
+        "Entity Framework Core",
+        "SQL Server",
       ],
       screenshots: [
         "/images/Jojo%27s%20Lechon/1.png",
@@ -104,7 +104,7 @@ export const portfolio: PortfolioData = {
         "/images/Jojo%27s%20Lechon/3.png",
       ],
       // Paste the deployed URL here to activate the "View Live" button.
-      liveUrl: '',
+      liveUrl: "https://jojolechon.runasp.net/",
       note: "The daily settlement module is part of this single production system, not a separate client project.",
     },
     // {
@@ -136,137 +136,158 @@ export const portfolio: PortfolioData = {
     //   note: 'Paid client project for a school. Teachers gave positive feedback after it was used.',
     // },
     {
-      id: 'server-monitoring',
-      title: 'Server Monitoring System',
-      category: 'Internship',
+      id: "server-monitoring",
+      title: "Server Monitoring System",
+      category: "Internship",
       summary:
-        'Developed a server monitoring system during my internship at CoreDev Solutions Inc., working across frontend and backend features to manage and display server-related information.',
+        "Developed a server monitoring system during my internship at CoreDev Solutions Inc., working across frontend and backend features to manage and display server-related information.",
       contributions: [
-        'Developed frontend interfaces using React',
-        'Worked on backend functionalities using Laravel',
-        'Integrated application data with PostgreSQL',
-        'Participated in system development, testing, and improvements',
+        "Developed frontend interfaces using React",
+        "Worked on backend functionalities using Laravel",
+        "Integrated application data with PostgreSQL",
+        "Participated in system development, testing, and improvements",
       ],
-      technologies: ['Laravel', 'React', 'PostgreSQL'],
+      technologies: ["Laravel", "React", "PostgreSQL"],
     },
 
     // Draft academic entries — review details and add your actual tech stack.
     {
-      id: 'student-information-system',
-      title: 'Student Information System',
-      category: 'Academic',
+      id: "seminar-booking-system",
+      title: "Seminar Booking System",
+      category: "Academic",
       summary:
-        'Academic project for organizing student records and school-related information through a structured system interface.',
+        "An academic web application that helps administrators manage seminars, organize event schedules, track participants, and monitor system activity from a single admin portal.",
       functionalities: [
-        'Student record management',
-        'Enrollment and profile information',
-        'Search and filtering of student data',
+        "Seminar creation and schedule management",
+        "Participant booking and capacity tracking",
+        "Dashboard with upcoming seminars and recent activity",
+        "Activity logs for monitoring admin actions",
+        "User management for administrator accounts",
+      ],
+      contributions: [
+        "Developed the admin portal and its core seminar management features",
+        "Built dashboard views for upcoming seminars and recent system activity",
+        "Implemented activity logging and user management modules",
+        "Deployed the application to a live hosting environment",
+      ],
+      technologies: [
+        "C#",
+        "ASP.NET Core MVC",
+        "Entity Framework Core",
+        "SQL Server",
+        "Razor",
+      ],
+      screenshots: [
+        "/images/SeminarBooking/dashboard.png",
+        "/images/SeminarBooking/serminar.png",
+        "/images/SeminarBooking/about.png",
+      ],
+      liveUrl: "https://sismundo.runasp.net",
+      note: "Academic project built to practice full-stack web development and solve a real record-keeping problem for seminar management.",
+    },
+    {
+      id: "student-information-system",
+      title: "Student Information System",
+      category: "Academic",
+      summary:
+        "Academic project for organizing student records and school-related information through a structured system interface.",
+      functionalities: [
+        "Student record management",
+        "Enrollment and profile information",
+        "Search and filtering of student data",
       ],
       technologies: [],
     },
     {
-      id: 'mini-lonely-survivor',
-      title: 'MiniLonelySurvivor',
-      category: 'Academic',
+      id: "mini-lonely-survivor",
+      title: "MiniLonelySurvivor",
+      category: "Academic",
       summary:
-        'Academic game project inspired by the mobile survival genre, focused on gameplay mechanics and interactive controls.',
+        "Academic game project inspired by the mobile survival genre, focused on gameplay mechanics and interactive controls.",
       functionalities: [
-        'Player movement and controls',
-        'Survival gameplay loop',
-        'Score and progress tracking',
+        "Player movement and controls",
+        "Survival gameplay loop",
+        "Score and progress tracking",
       ],
       technologies: [],
     },
     {
-      id: 'ecommerce',
-      title: 'Ecommerce',
-      category: 'Academic',
+      id: "ecommerce",
+      title: "Ecommerce",
+      category: "Academic",
       summary:
-        'Academic e-commerce website covering product browsing, cart handling, and the order flow.',
+        "Academic e-commerce website covering product browsing, cart handling, and the order flow.",
       functionalities: [
-        'Product listing and browsing',
-        'Shopping cart',
-        'Checkout and order flow',
+        "Product listing and browsing",
+        "Shopping cart",
+        "Checkout and order flow",
       ],
       technologies: [],
     },
     {
-      id: 'bookify',
-      title: 'Bookify — Booking Management System',
-      category: 'Academic',
+      id: "ragnarok-online-clone",
+      title: "Ragnarok Online Clone",
+      category: "Academic",
       summary:
-        'Academic booking management system for handling reservations and booking records in one place.',
+        "Academic project recreating core mechanics of Ragnarok Online as a learning exercise in game development.",
       functionalities: [
-        'Booking creation and management',
-        'Reservation records',
-        'Schedule or availability viewing',
+        "Character movement and controls",
+        "Game interface",
+        "Basic combat or interaction systems",
       ],
       technologies: [],
     },
     {
-      id: 'ragnarok-online-clone',
-      title: 'Ragnarok Online Clone',
-      category: 'Academic',
+      id: "clinic-chatbot",
+      title: "Clinic Chatbot",
+      category: "Academic",
       summary:
-        'Academic project recreating core mechanics of Ragnarok Online as a learning exercise in game development.',
+        "Academic chatbot project for answering clinic-related questions and guiding users through basic inquiries.",
       functionalities: [
-        'Character movement and controls',
-        'Game interface',
-        'Basic combat or interaction systems',
+        "Conversational chat interface",
+        "Frequently asked question responses",
+        "Clinic information guidance",
       ],
       technologies: [],
     },
     {
-      id: 'clinic-chatbot',
-      title: 'Clinic Chatbot',
-      category: 'Academic',
+      id: "flood-controller",
+      title: "Flood Controller",
+      category: "Academic",
       summary:
-        'Academic chatbot project for answering clinic-related questions and guiding users through basic inquiries.',
+        "Academic project focused on monitoring flood-related data and handling alert or control responses through a system interface.",
       functionalities: [
-        'Conversational chat interface',
-        'Frequently asked question responses',
-        'Clinic information guidance',
-      ],
-      technologies: [],
-    },
-    {
-      id: 'flood-controller',
-      title: 'Flood Controller',
-      category: 'Academic',
-      summary:
-        'Academic project focused on monitoring flood-related data and handling alert or control responses through a system interface.',
-      functionalities: [
-        'Flood level monitoring',
-        'Alert or threshold handling',
-        'Control actions dashboard',
+        "Flood level monitoring",
+        "Alert or threshold handling",
+        "Control actions dashboard",
       ],
       technologies: [],
     },
 
     // Draft personal entries — review details and add your actual tech stack.
     {
-      id: 'basketball-scoreboard',
-      title: 'Basketball Scoreboard',
-      category: 'Personal Project',
+      id: "basketball-scoreboard",
+      title: "Basketball Scoreboard",
+      category: "Personal Project",
       summary:
-        'Personal project for tracking basketball scores and displaying game information digitally.',
+        "Personal project for tracking basketball scores and displaying game information digitally.",
       functionalities: [
-        'Score tracking',
-        'Game clock',
-        'Team and player display',
+        "Score tracking",
+        "Game clock",
+        "Team and player display",
       ],
       technologies: [],
     },
     {
-      id: 'pycc-website',
-      title: 'Parish Youth Coordination Council (PYCC) Website',
-      category: 'Personal Project',
+      id: "pycc-website",
+      title: "Parish Youth Coordination Council (PYCC) Website",
+      category: "Personal Project",
       summary:
-        'Personal website project for the Parish Youth Coordination Council, built to share organization information and updates.',
+        "Personal website project for the Parish Youth Coordination Council, built to share organization information and updates.",
       functionalities: [
-        'Organization profile pages',
-        'Activity and event updates',
-        'Contact information',
+        "Organization profile pages",
+        "Activity and event updates",
+        "Contact information",
       ],
       technologies: [],
     },
@@ -274,87 +295,87 @@ export const portfolio: PortfolioData = {
 
   skillGroups: [
     {
-      title: 'Frontend',
-      icon: 'code',
-      skills: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS'],
+      title: "Frontend",
+      icon: "code",
+      skills: ["React", "JavaScript", "HTML5", "CSS3", "Tailwind CSS"],
     },
     {
-      title: 'Backend',
-      icon: 'server',
-      skills: ['C#', 'ASP.NET Core Web API', 'Laravel'],
+      title: "Backend",
+      icon: "server",
+      skills: ["C#", "ASP.NET Core Web API", "Laravel"],
     },
     {
-      title: 'Database',
-      icon: 'database',
-      skills: ['Microsoft SQL Server', 'PostgreSQL', 'MySQL'],
+      title: "Database",
+      icon: "database",
+      skills: ["Microsoft SQL Server", "PostgreSQL", "MySQL"],
     },
     {
-      title: 'Tools and Development',
-      icon: 'tools',
-      skills: ['Git', 'GitHub', 'Visual Studio Code', 'Postman', 'Vite'],
+      title: "Tools and Development",
+      icon: "tools",
+      skills: ["Git", "GitHub", "Visual Studio Code", "Postman", "Vite"],
     },
   ],
 
   experience: [
     {
-      role: 'Software Developer',
+      role: "Software Developer",
       organization: "Jojo's Lechon",
-      period: '2026 Apr – Present', // placeholder dates
-      context: 'Real Business System Development',
+      period: "2026 Apr – Present", // placeholder dates
+      context: "Real Business System Development",
       points: [
-        'Developed and deployed a booking and management system.',
-        'Developed inventory and daily settlement functionalities.',
-        'Managed frontend, backend, and database development.',
-        'Handled production deployment and system maintenance.',
-        'Worked with actual business requirements and operational workflows.',
+        "Developed and deployed a booking and management system.",
+        "Developed inventory and daily settlement functionalities.",
+        "Managed frontend, backend, and database development.",
+        "Handled production deployment and system maintenance.",
+        "Worked with actual business requirements and operational workflows.",
       ],
     },
     {
-      role: 'Intern Developer',
-      organization: 'CoreDev Solutions Inc.',
-      period: '2026 Jun – 2026 Sept', // placeholder dates
-      context: '250 Hours of Internship',
+      role: "Intern Developer",
+      organization: "CoreDev Solutions Inc.",
+      period: "2026 Jun – 2026 Sept", // placeholder dates
+      context: "250 Hours of Internship",
       points: [
-        'Developed a server monitoring system using Laravel, React, and PostgreSQL.',
-        'Built frontend interfaces and backend functionalities.',
-        'Designed and integrated database structures.',
-        'Participated in system testing and feature improvements.',
+        "Developed a server monitoring system using Laravel, React, and PostgreSQL.",
+        "Built frontend interfaces and backend functionalities.",
+        "Designed and integrated database structures.",
+        "Participated in system testing and feature improvements.",
       ],
     },
   ],
 
   education: {
-    school: 'Asian College of Technology',
-    degree: 'Bachelor of Science in Computer Science',
-    period: 'Expected Graduation: 2027',
+    school: "Asian College of Technology",
+    degree: "Bachelor of Science in Computer Science",
+    period: "Expected Graduation: 2027",
   },
 
   achievements: [
     {
       title: "Dean's Lister",
-      detail: '2025',
-      icon: 'award',
+      detail: "2025",
+      icon: "award",
     },
     {
-      title: 'Champion — School Programming Competition',
-      detail: '2025',
-      icon: 'trophy',
+      title: "Champion — School Programming Competition",
+      detail: "2025",
+      icon: "trophy",
     },
     {
-      title: 'Participant — Cash 30 Hackathon',
-      detail: 'Professional activity',
-      icon: 'users',
+      title: "Participant — Cash 30 Hackathon",
+      detail: "Professional activity",
+      icon: "users",
     },
   ],
 
   navigation: [
-    { label: 'Home', href: '#home', icon: 'home' },
-    { label: 'About', href: '#about', icon: 'user' },
-    { label: 'Services', href: '#services', icon: 'layers' },
-    { label: 'Projects', href: '#projects', icon: 'grid' },
-    { label: 'Skills', href: '#skills', icon: 'code' },
-    { label: 'Experience', href: '#experience', icon: 'briefcase' },
-    { label: 'Achievements', href: '#achievements', icon: 'award' },
-    { label: 'Contact', href: '#contact', icon: 'mail' },
+    { label: "Home", href: "#home", icon: "home" },
+    { label: "About", href: "#about", icon: "user" },
+    { label: "Services", href: "#services", icon: "layers" },
+    { label: "Projects", href: "#projects", icon: "grid" },
+    { label: "Skills", href: "#skills", icon: "code" },
+    { label: "Experience", href: "#experience", icon: "briefcase" },
+    { label: "Achievements", href: "#achievements", icon: "award" },
+    { label: "Contact", href: "#contact", icon: "mail" },
   ],
-}
+};
