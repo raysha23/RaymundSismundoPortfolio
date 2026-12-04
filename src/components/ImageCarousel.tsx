@@ -93,12 +93,22 @@ export default function ImageCarousel({ images, title, className = '' }: ImageCa
         onPointerCancel={endDrag}
       >
         {images.map((src, index) => (
-          <div key={src} className="relative h-full w-full shrink-0 snap-center">
+          <div
+            key={src}
+            className="relative h-full w-full shrink-0 snap-center overflow-hidden bg-[#0a1120]"
+          >
+            <img
+              src={src}
+              alt=""
+              aria-hidden="true"
+              draggable={false}
+              className="absolute inset-0 h-full w-full scale-110 object-cover opacity-40 blur-2xl"
+            />
             <img
               src={src}
               alt={`${title} — screenshot ${index + 1} of ${images.length}`}
               draggable={false}
-              className="h-full w-full object-cover object-top"
+              className="relative z-10 h-full w-full object-contain"
             />
           </div>
         ))}

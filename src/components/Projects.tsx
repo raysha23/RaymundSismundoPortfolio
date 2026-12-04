@@ -63,6 +63,12 @@ export default function Projects() {
                         <h4 className="text-lg font-semibold leading-snug text-white">
                           {project.title}
                         </h4>
+                        {project.video !== undefined && (
+                          <span className="mt-2 inline-flex w-fit items-center gap-1.5 rounded-md border border-accent/30 bg-accent/10 px-2 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-accent">
+                            <Icon name="play" size={12} />
+                            Demo video
+                          </span>
+                        )}
                         <p className="mt-3 flex-1 text-sm leading-relaxed text-muted">
                           {project.summary}
                         </p>

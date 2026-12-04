@@ -82,6 +82,24 @@ export default function ProjectModal({ project, onClose }: ProjectModalProps) {
         </div>
 
         <div className="space-y-8 px-6 py-7 sm:px-8">
+          {project.video ? (
+            <div className="space-y-3">
+              <h3 className="flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.14em] text-accent">
+                <Icon name="play" size={16} />
+                Demo video
+              </h3>
+              <div className="overflow-hidden rounded-xl border border-line bg-black">
+                <video
+                  src={project.video}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  className="aspect-video w-full"
+                />
+              </div>
+            </div>
+          ) : null}
+
           {project.screenshots?.length ? (
             <div className="aspect-[16/9] overflow-hidden rounded-xl border border-line">
               <ImageCarousel images={project.screenshots} title={project.title} />

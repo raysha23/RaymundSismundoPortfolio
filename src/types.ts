@@ -23,6 +23,7 @@ export interface Project {
   planned?: string[]
   technologies: string[]
   screenshots?: string[]
+  video?: string
   liveUrl?: string
   note?: string
 }
